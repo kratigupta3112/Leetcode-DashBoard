@@ -1,5 +1,25 @@
 [
   {
+    "id": 8631234,
+    "date": "2026-12-01T20:18:09.950128+00:00",
+    "location": "",
+    "company": "Groww Vs Floqast For An",
+    "role": "SDE 2",
+    "yoe": 3.5,
+    "base": 2.0,
+    "total": 3.5
+  },
+  {
+    "id": 8631234,
+    "date": "2026-12-01T20:18:09.950128+00:00",
+    "location": "Pune, Hybrid (3 Days Wfo)",
+    "company": "Hich Gives Better Growth And Scope As An",
+    "role": "SDE 2",
+    "yoe": null,
+    "base": 40.0,
+    "total": 44.0
+  },
+  {
     "id": 8628336,
     "date": "2026-11-29T06:00:46.790067+00:00",
     "location": "Bengaluru",
@@ -8,6 +28,16 @@
     "yoe": 5.0,
     "base": 43.0,
     "total": 4.0
+  },
+  {
+    "id": 8627604,
+    "date": "2026-11-28T12:10:18.587191+00:00",
+    "location": "",
+    "company": "Oracle",
+    "role": "24 Lpa",
+    "yoe": null,
+    "base": 6.0,
+    "total": 6.0
   },
   {
     "id": 8627557,
@@ -38,16 +68,6 @@
     "yoe": 5.0,
     "base": 39.0,
     "total": 39.0
-  },
-  {
-    "id": 8623020,
-    "date": "2026-11-24T05:29:22.962007+00:00",
-    "location": "",
-    "company": "He Interview Process At Angel One For An",
-    "role": "SDE 1",
-    "yoe": null,
-    "base": 4.0,
-    "total": 4.0
   },
   {
     "id": 8622212,
@@ -1858,15 +1878,5 @@
     "yoe": null,
     "base": 42.0,
     "total": 90.0
-  },
-  {
-    "id": 8328175,
-    "date": "2026-06-11T15:29:53.083790+00:00",
-    "location": "",
-    "company": "Equivalent To",
-    "role": "SDE 2",
-    "yoe": null,
-    "base": 2.0,
-    "total": 2.0
   }
 ]

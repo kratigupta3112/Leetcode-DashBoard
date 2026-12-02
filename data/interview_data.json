@@ -1,5 +1,19 @@
 [
   {
+    "id": 8631704,
+    "date": "2026-12-02T08:45:53.737344+00:00",
+    "company": "Google India Ae: Cleared All Tech Rounds, Stuck",
+    "role": "L4",
+    "yoe": null,
+    "outcome": "unknown",
+    "rounds": null,
+    "title": "Google India AE: Cleared all tech rounds, stuck in Active Pool + G&L redo - realistic chances ?",
+    "summary": "Company : Google\nRole : Application Engineer (L4)\nYOE: ~4 (Java / Spring Boot backend) | Location: IndiaLooking for an honest reality check from Googlers or anyone who has been in a similar boat.My situation:\n\nCompleted the interview loop for General",
+    "url": "https://leetcode.com/discuss/post/8631704/google-india-ae-cleared-all-tech-rounds-81m1x",
+    "upvotes": 1,
+    "comments": 1
+  },
+  {
     "id": 8625482,
     "date": "2026-11-26T09:36:18.365383+00:00",
     "company": "Wellsfargo",
@@ -53,7 +67,7 @@
     "summary": "Sharing my recent interview experience for the Forward Deployed Engineer (FDE) role at Atlassian. Hope this helps others preparing for similar roles.The interview process consisted of four rounds:Round 1: Project DiscussionDiscussion around my previo",
     "url": "https://leetcode.com/discuss/post/8617166/atlassian-fde-forward-deployed-engineer-a5xa6",
     "upvotes": 4,
-    "comments": 1
+    "comments": 2
   },
   {
     "id": 8616474,
@@ -598,7 +612,7 @@
     "title": "Kotak | SDE-2 interview Experience",
     "summary": "Hi\nCuurent Exp:3.5 years in FAANG(SDE-2)Round 1 : Bar Raiser (90 mins)This was a DSA + LLD + Distributed Systems round.DSA: https://leetcode.com/problems/course-schedule/description/ and https://leetcode.com/problems/house-robber-ii/description/LLD:",
     "url": "https://leetcode.com/discuss/post/8532150/kotak-sde-2-interview-experience-by-anon-7g5n",
-    "upvotes": 1,
+    "upvotes": 2,
     "comments": 2
   },
   {
@@ -3666,19 +3680,5 @@
     "url": "https://leetcode.com/discuss/post/7178192/my-arcesium-sse-interview-experience-by-c91c5",
     "upvotes": 20,
     "comments": 4
-  },
-  {
-    "id": 7176200,
-    "date": "2025-09-10T17:36:23.957891+00:00",
-    "company": "Netapp Interview Round1",
-    "role": "N/A",
-    "yoe": null,
-    "outcome": "unknown",
-    "rounds": null,
-    "title": "Netapp Interview Round1",
-    "summary": "Cant really find good resources for netapp interviews. Can anyone suggest some topics?Update\nDid a long discussion on docker and kubernetes, then went ahead with\nFind prime numbers till given number n, all this went around for 15minutes, then gave a",
-    "url": "https://leetcode.com/discuss/post/7176200/any-tips-for-netapp-interview-round1-by-ve3fi",
-    "upvotes": 3,
-    "comments": 0
   }
 ]
