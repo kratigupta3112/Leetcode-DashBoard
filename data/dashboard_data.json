@@ -1,5 +1,15 @@
 [
   {
+    "id": 8633012,
+    "date": "2026-12-03T10:44:32.892920+00:00",
+    "location": "Bangalore 5 Days Wfo",
+    "company": "Cashfree",
+    "role": "Sde-2",
+    "yoe": 3.5,
+    "base": 2.0,
+    "total": 5.0
+  },
+  {
     "id": 8631234,
     "date": "2026-12-01T20:18:09.950128+00:00",
     "location": "",
@@ -1868,15 +1878,5 @@
     "yoe": 3.9,
     "base": 42.0,
     "total": 21.0
-  },
-  {
-    "id": 8329140,
-    "date": "2026-06-12T06:28:24.414791+00:00",
-    "location": "",
-    "company": "Data Engineer",
-    "role": "N/A",
-    "yoe": null,
-    "base": 42.0,
-    "total": 90.0
   }
 ]
