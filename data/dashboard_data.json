@@ -1,5 +1,25 @@
 [
   {
+    "id": 8636630,
+    "date": "2026-12-06T14:34:26.857848+00:00",
+    "location": "Bengaluru",
+    "company": "Dell Technologies",
+    "role": "N/A",
+    "yoe": 7.0,
+    "base": 3.0,
+    "total": 51.37
+  },
+  {
+    "id": 8636470,
+    "date": "2026-12-06T11:07:19.772389+00:00",
+    "location": "",
+    "company": "Backend Engineer",
+    "role": "Final Round",
+    "yoe": 6.0,
+    "base": 21.0,
+    "total": 15.0
+  },
+  {
     "id": 8635995,
     "date": "2026-12-06T02:56:09.557991+00:00",
     "location": "",
@@ -1858,15 +1878,5 @@
     "yoe": 6.0,
     "base": 6.0,
     "total": 5.0
-  },
-  {
-    "id": 8334015,
-    "date": "2026-06-14T17:19:53.414745+00:00",
-    "location": "Remote/Bengaluru [Depends On Team]",
-    "company": "Juniper Square",
-    "role": "Software Engineer 1",
-    "yoe": null,
-    "base": 1.0,
-    "total": 7.5
   }
 ]
