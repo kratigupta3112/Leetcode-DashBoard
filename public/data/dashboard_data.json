@@ -1,5 +1,15 @@
 [
   {
+    "id": 8635995,
+    "date": "2026-12-06T02:56:09.557991+00:00",
+    "location": "",
+    "company": "Salesforce MTS Vs Amazon",
+    "role": "SDE2",
+    "yoe": 3.5,
+    "base": 33.0,
+    "total": 33.0
+  },
+  {
     "id": 8634572,
     "date": "2026-12-04T19:04:17.174268+00:00",
     "location": "Bengaluru",
@@ -1858,15 +1868,5 @@
     "yoe": null,
     "base": 1.0,
     "total": 7.5
-  },
-  {
-    "id": 8333847,
-    "date": "2026-06-14T15:32:51.155240+00:00",
-    "location": "Pune, Maharastra, India",
-    "company": "Bajaj Finserv Health",
-    "role": "N/A",
-    "yoe": 0.0,
-    "base": 3.0,
-    "total": 12.0
   }
 ]
