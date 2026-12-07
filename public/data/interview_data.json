@@ -1,5 +1,19 @@
 [
   {
+    "id": 8637745,
+    "date": "2026-12-07T13:27:47.862268+00:00",
+    "company": "Is Golang Acceptable For Lld/Machine Coding Roun",
+    "role": "backend engineer",
+    "yoe": 2.5,
+    "outcome": "unknown",
+    "rounds": null,
+    "title": "Is Golang acceptable for LLD/Machine Coding rounds at Big Tech, or should I switch to C++?",
+    "summary": "Hi everyone,I'm a backend engineer with 2.5 years of experience. I'm comfortable with LLD in Golang and use C++ for DSA.However, I've heard that companies prefer traditional OOP languages like Java or C++ for LLD and machine coding rounds.My concern",
+    "url": "https://leetcode.com/discuss/post/8637745/is-golang-acceptable-for-lldmachine-codi-klnn",
+    "upvotes": 3,
+    "comments": 1
+  },
+  {
     "id": 8631704,
     "date": "2026-12-02T08:45:53.737344+00:00",
     "company": "Google India Ae: Cleared All Tech Rounds, Stuck",
@@ -66,7 +80,7 @@
     "title": "Atlassian FDE (Forward Deployed Engineer) Interview Experience",
     "summary": "Sharing my recent interview experience for the Forward Deployed Engineer (FDE) role at Atlassian. Hope this helps others preparing for similar roles.The interview process consisted of four rounds:Round 1: Project DiscussionDiscussion around my previo",
     "url": "https://leetcode.com/discuss/post/8617166/atlassian-fde-forward-deployed-engineer-a5xa6",
-    "upvotes": 6,
+    "upvotes": 7,
     "comments": 2
   },
   {
@@ -627,7 +641,7 @@
     "summary": "Google Hiring Assessment (GHA)\nThe GHA had multiple situational questions around work style, decision-making under pressure, and mindset at work.\nI went through a few YouTube videos beforehand to better understand the type of questions and how to app",
     "url": "https://leetcode.com/discuss/post/8527382/google-swe-ii-l3-interview-experience-in-hkeb",
     "upvotes": 11,
-    "comments": 12
+    "comments": 13
   },
   {
     "id": 8527332,
@@ -3652,19 +3666,5 @@
     "url": "https://leetcode.com/discuss/post/7197341/phonepe-interview-experience-by-anonymou-15gi",
     "upvotes": 7,
     "comments": 9
-  },
-  {
-    "id": 7182332,
-    "date": "2025-09-12T12:21:56.365784+00:00",
-    "company": "Uber",
-    "role": "SDE",
-    "yoe": 3.0,
-    "outcome": "unknown",
-    "rounds": 4,
-    "title": "Uber SDE-2 Interview Experience || L4 || Bangalore ",
-    "summary": "🚖 Uber SDE-2 Interview Experience (Bangalore)Process: Referral\nMy Experience: 3 years as SDE-1\nTotal Rounds: 5 (1 elimination coding + 4 interviews)📌 Round 0 – Elimination Coding Round\n\nProblem Statement:\nGiven an array of integers nums and an intege",
-    "url": "https://leetcode.com/discuss/post/7182332/uber-sde-2-interview-experience-l4-banga-fd1d",
-    "upvotes": 30,
-    "comments": 11
   }
 ]
