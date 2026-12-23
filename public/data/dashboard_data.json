@@ -1,5 +1,15 @@
 [
   {
+    "id": 8658605,
+    "date": "2026-12-23T12:08:24.899679+00:00",
+    "location": "Hyderabad, India",
+    "company": "Amazon",
+    "role": "Software Development Engineer Ii (Sde Ii, L5)",
+    "yoe": 3.0,
+    "base": 43.0,
+    "total": 43.0
+  },
+  {
     "id": 8657529,
     "date": "2026-12-22T14:26:33.393583+00:00",
     "location": "",
@@ -360,6 +370,16 @@
     "total": 7.0
   },
   {
+    "id": 8598912,
+    "date": "2026-11-02T13:00:36.625029+00:00",
+    "location": "Remote",
+    "company": "Atlassian",
+    "role": "P40",
+    "yoe": 3.0,
+    "base": 47.0,
+    "total": 80.0
+  },
+  {
     "id": 8596558,
     "date": "2026-10-31T21:38:45.254709+00:00",
     "location": "Pune",
@@ -398,16 +418,6 @@
     "yoe": null,
     "base": 44.0,
     "total": 2.0
-  },
-  {
-    "id": 8592521,
-    "date": "2026-10-28T11:51:17.487189+00:00",
-    "location": "Hyderabad, India",
-    "company": "Amazon",
-    "role": "Software Development Engineer Ii (Sde Ii, L5)",
-    "yoe": 3.0,
-    "base": 43.0,
-    "total": 43.0
   },
   {
     "id": 8591103,
