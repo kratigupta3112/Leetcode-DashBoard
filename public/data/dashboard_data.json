@@ -1,5 +1,15 @@
 [
   {
+    "id": 8659775,
+    "date": "2026-12-24T09:29:49.112620+00:00",
+    "location": "",
+    "company": "Compensation",
+    "role": "4 Yoe",
+    "yoe": null,
+    "base": 2.0,
+    "total": 2.0
+  },
+  {
     "id": 8658605,
     "date": "2026-12-23T12:08:24.899679+00:00",
     "location": "Hyderabad, India",
@@ -1848,25 +1858,5 @@
     "yoe": 7.0,
     "base": 45.0,
     "total": 68.0
-  },
-  {
-    "id": 8356567,
-    "date": "2026-06-24T18:46:55.945248+00:00",
-    "location": "Gurugram",
-    "company": "Blinkit (eternal)",
-    "role": "N/A",
-    "yoe": 3.0,
-    "base": 36.0,
-    "total": 36.0
-  },
-  {
-    "id": 8356499,
-    "date": "2026-06-24T18:12:33.549133+00:00",
-    "location": "Bengaluru",
-    "company": "Salesforce",
-    "role": "N/A",
-    "yoe": 2.0,
-    "base": 27.0,
-    "total": 27.0
   }
 ]
