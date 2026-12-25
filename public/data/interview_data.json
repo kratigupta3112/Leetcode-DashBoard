@@ -109,7 +109,7 @@
     "summary": "Sharing my recent interview experience for the Forward Deployed Engineer (FDE) role at Atlassian. Hope this helps others preparing for similar roles.The interview process consisted of four rounds:Round 1: Project DiscussionDiscussion around my previo",
     "url": "https://leetcode.com/discuss/post/8617166/atlassian-fde-forward-deployed-engineer-a5xa6",
     "upvotes": 8,
-    "comments": 2
+    "comments": 3
   },
   {
     "id": 8616474,
@@ -1270,7 +1270,7 @@
     "title": "Interview Experience at Docusign | SDE 2 | Reject",
     "summary": "Round 1:\nGenerate ParenthesesRound 2:\nI was asked to implement a system with two main functions:\ngetContinueWatching()\nThis function displays to the user a list of the K most recent movies or content IDs they are in the process of watching.\nputCurren",
     "url": "https://leetcode.com/discuss/post/8330921/interview-experience-at-docusign-sde-2-r-286e",
-    "upvotes": 3,
+    "upvotes": 4,
     "comments": 3
   },
   {
