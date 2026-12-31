@@ -1,5 +1,35 @@
 [
   {
+    "id": 8669695,
+    "date": "2026-12-31T11:15:58.199415+00:00",
+    "location": "",
+    "company": "5 YOE",
+    "role": "Data Engineer",
+    "yoe": null,
+    "base": 5.0,
+    "total": 5.0
+  },
+  {
+    "id": 8669695,
+    "date": "2026-12-31T11:15:58.199415+00:00",
+    "location": "",
+    "company": "5 YOE",
+    "role": "Data Engineer",
+    "yoe": 5.0,
+    "base": 5.0,
+    "total": 32.0
+  },
+  {
+    "id": 8669695,
+    "date": "2026-12-31T11:15:58.199415+00:00",
+    "location": "",
+    "company": "5 YOE",
+    "role": "Data Engineer",
+    "yoe": null,
+    "base": 25.0,
+    "total": 25.0
+  },
+  {
     "id": 8666935,
     "date": "2026-12-29T14:34:33.152304+00:00",
     "location": "",
