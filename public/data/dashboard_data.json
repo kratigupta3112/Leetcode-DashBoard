@@ -1,5 +1,15 @@
 [
   {
+    "id": 8670508,
+    "date": "2027-01-01T05:33:58.621303+00:00",
+    "location": "",
+    "company": "L4",
+    "role": "4 Yoe",
+    "yoe": null,
+    "base": 4.0,
+    "total": 4.6
+  },
+  {
     "id": 8669695,
     "date": "2026-12-31T11:15:58.199415+00:00",
     "location": "",
@@ -1898,25 +1908,5 @@
     "yoe": 4.0,
     "base": 38.0,
     "total": 38.0
-  },
-  {
-    "id": 8360419,
-    "date": "2026-06-27T00:25:40.052345+00:00",
-    "location": "",
-    "company": "Hyderabad",
-    "role": "New Grad",
-    "yoe": null,
-    "base": 1.0,
-    "total": 31.0
-  },
-  {
-    "id": 8360065,
-    "date": "2026-06-26T17:08:51.348966+00:00",
-    "location": "",
-    "company": "Microsoft",
-    "role": "N/A",
-    "yoe": 7.0,
-    "base": 45.0,
-    "total": 68.0
   }
 ]
